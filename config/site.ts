@@ -7,7 +7,7 @@ export const siteConfig = {
   location: "Addis Ababa, Ethiopia",
   availability: "Available for remote roles, contract work and selected freelance analytics projects",
   shortAvailability: "Available for remote and freelance opportunities",
-  baseUrl: "https://eyobyohannes.com",
+  baseUrl: "https://eyob-yohannes-portfolio-site.vercel.app",
   social: {
     github: "https://github.com/Eyob-Yohannes1862",
     linkedin: "https://www.linkedin.com/in/eyob-yohannes19851862"
